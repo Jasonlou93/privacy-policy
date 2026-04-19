@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="zh-TW">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
+    <title>隱私權政策 - 資料收集聲明 (繁體中文版)</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            background-color: #f2f4f8;
+            /* 設定字體優先序：新細明體 (PMingLiU / MingLiU) 為首選，其餘作為 fallback */
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', '細明體', 'Times New Roman', serif;
+            line-height: 1.6;
+            color: #1e2a36;
+            padding: 2rem 1rem;
+        }
+
+        /* 主要內容卡片 */
+        .privacy-card {
+            max-width: 900px;
+            margin: 0 auto;
+            background: #ffffff;
+            border-radius: 24px;
+            box-shadow: 0 16px 32px rgba(0, 0, 0, 0.06), 0 4px 12px rgba(0, 0, 0, 0.03);
+            overflow: hidden;
+            transition: all 0.2s;
+        }
+
+        /* 頁首區域 */
+        .privacy-header {
+            padding: 2rem 2rem 1.2rem 2rem;
+            border-bottom: 1px solid #e2e8f0;
+            background: #fefefe;
+        }
+
+        .privacy-header h1 {
+            font-size: 2rem;
+            font-weight: 600;
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', serif;
+            color: #1f3b4c;
+            letter-spacing: 1px;
+            margin-bottom: 0.5rem;
+            border-left: 5px solid #2c7a6e;
+            padding-left: 1rem;
+        }
+
+        .last-updated-badge {
+            display: inline-block;
+            background: #e9f0f5;
+            color: #2c5a6e;
+            font-size: 0.75rem;
+            font-weight: 500;
+            padding: 0.2rem 0.9rem;
+            border-radius: 30px;
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', monospace;
+            margin-top: 0.6rem;
+        }
+
+        /* 內文區域 */
+        .privacy-content {
+            padding: 1.8rem 2rem 2.5rem 2rem;
+        }
+
+        /* 每一個章節 */
+        .policy-section {
+            margin-bottom: 2rem;
+            scroll-margin-top: 1rem;
+        }
+
+        .policy-section h2 {
+            font-size: 1.55rem;
+            font-weight: 600;
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', serif;
+            color: #1a4b5f;
+            margin-bottom: 0.75rem;
+            display: flex;
+            align-items: center;
+            gap: 0.5rem;
+            border-bottom: 1px solid #dce5ec;
+            padding-bottom: 0.3rem;
+        }
+
+        .policy-section h2::before {
+            content: "◆";
+            font-size: 1.2rem;
+            color: #2c7a6e;
+            font-weight: normal;
+        }
+
+        .policy-section p {
+            font-size: 1rem;
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', serif;
+            color: #2a3e4c;
+            margin-bottom: 0.85rem;
+            line-height: 1.65;
+        }
+
+        /* 重點提示框 */
+        .highlight-box {
+            background: #f8fafc;
+            border-left: 5px solid #2c7a6e;
+            padding: 1rem 1.2rem;
+            border-radius: 16px;
+            margin: 1rem 0;
+            font-size: 0.95rem;
+            color: #1e3a47;
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', serif;
+            box-shadow: 0 1px 2px rgba(0,0,0,0.02);
+        }
+
+        /* SDK 列表樣式 (未整合) */
+        .sdk-list {
+            background: #f3f7fb;
+            border-radius: 20px;
+            padding: 1rem 1.6rem;
+            margin: 1rem 0;
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', monospace;
+            font-size: 0.9rem;
+            color: #1f4b5e;
+            list-style: none;
+            border: 1px solid #e2edf2;
+        }
+
+        .sdk-list li {
+            margin-bottom: 0.5rem;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', serif;
+        }
+
+        .sdk-list li::before {
+            content: "✖";
+            color: #2c7a6e;
+            font-weight: bold;
+            font-size: 0.95rem;
+        }
+
+        /* 兒童隱私專區 */
+        .children-note {
+            background: #fff9ef;
+            border-radius: 20px;
+            padding: 1rem 1.5rem;
+            margin: 1rem 0;
+            border: 1px solid #ffdfb3;
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', serif;
+        }
+
+        /* 更新與同意區塊 */
+        .update-note {
+            background: #eef3fa;
+            border-radius: 20px;
+            padding: 1rem 1.5rem;
+            margin-top: 1.2rem;
+            font-size: 0.92rem;
+            border: 1px solid #cfdfed;
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', serif;
+        }
+
+        /* 頁腳聯絡資訊 */
+        .footer-note {
+            margin-top: 2rem;
+            padding-top: 1.2rem;
+            border-top: 1px solid #dee6ef;
+            font-size: 0.75rem;
+            color: #5c6f87;
+            text-align: center;
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', serif;
+        }
+
+        /* 自訂清單樣式 */
+        ul, ol {
+            font-family: 'PMingLiU', 'MingLiU', '新細明體', serif;
+            padding-left: 1.2rem;
+            margin: 0.5rem 0 0.8rem 0;
+            color: #2a3e4c;
+        }
+        li {
+            margin-bottom: 0.3rem;
+        }
+
+        @media (max-width: 640px) {
+            .privacy-header, .privacy-content {
+                padding-left: 1.25rem;
+                padding-right: 1.25rem;
+            }
+            .policy-section h2 {
+                font-size: 1.4rem;
+            }
+            .privacy-header h1 {
+                font-size: 1.7rem;
+            }
+        }
+    </style>
+</head>
+<body>
+
+<div class="privacy-card">
+    <div class="privacy-header">
+        <h1>資料收集聲明</h1>
+        <div class="last-updated-badge">📅 最後更新：2026年4月</div>
+        <p style="margin-top: 0.8rem; color: #4f6f8a; font-size: 0.9rem; font-family: 'PMingLiU', 'MingLiU', '新細明體', serif;">本聲明適用於 [倉頡方塊] 的所有版本與服務。</p>
+    </div>
+
+    <div class="privacy-content">
+        <!-- 章節 1：核心不收集聲明 -->
+        <div class="policy-section">
+            <h2>隱私保護承諾</h2>
+            <p><strong>[倉頡方塊]</strong> 尊重並保護每一位用戶的隱私。本應用 <strong>不會以任何方式收集、儲存或分享</strong> 您的個人身分資訊、裝置位置、通訊錄或任何其他個人資料。我們秉持最小化資料原則，致力於為您提供無需擔憂隱私洩漏的純淨體驗。</p>
+        </div>
+
+        <!-- 章節 2：第三方服務 -->
+        <div class="policy-section">
+            <h2>第三方服務</h2>
+            <p>本應用 <strong>可能使用Google Play 服務。</strong>其隱私政策請參考<a><href="https://policies.google.com/privacy">Google 隱私政策</p>
+            <p>没有任何第三方 SDK，我們無法也不存在向外部共享或出售資料的情形。所有功能均依賴本地運算，您的隱私僅留在您自己的裝置上。</p>
+        </div>
+
+        <!-- 章節 3：兒童隱私 -->
+        <div class="policy-section">
+            <h2>兒童隱私保護</h2>
+            <div class="children-note">
+                <p>🧒 本應用不會 knowingly（在知情情況下）收集 13 歲以下兒童的個人資訊。我們的內容與功能設計適合全年齡段，且由於應用本身不收集任何資料，因此不會出於任何目的（包括定向廣告或分析）追蹤兒童的行為。</p>
+                <p style="margin-top: 0.6rem;">如果您是家長或監護人，並認為我們無意中處理了您孩子的資訊（儘管我們並不收集資訊），請透過下方聯絡方式告知我們，我們承諾將在第一時間確認並確保無任何資料殘留。</p>
+            </div>
+        </div>
+
+        <!-- 章節 4：政策更新與重新徵求同意 -->
+        <div class="policy-section">
+            <h2>政策更新與用戶同意</h2>
+            <div class="update-note">
+                <p><strong>🔄 未來變更承諾</strong><br>
+                若未來因功能擴展、法律要求或架構調整，導致本應用可能需要收集任何個人資料，我們將：<br>
+                1️⃣ 在本頁面進行<strong>顯著更新</strong>（包括醒目彈窗或應用內通知）；<br>
+                2️⃣ <strong>重新徵求您的明確同意</strong>（例如透過單獨的授權彈窗或勾選同意框）；<br>
+                3️⃣ 清晰說明收集資料的類型、目的、儲存期限及用戶權利。<br>
+                在此之前，我們仍堅守零資料收集原則。您可隨時透過應用內「關於」頁面或下方聯絡方式查看本政策最新版本。</p>
+            </div>
+        </div>
+
+        <!-- 章節 5：用戶權利與聯絡方式 (Google Play 必備) -->
+        <div class="policy-section">
+            <h2>您的權利與聯絡我們</h2>
+            <p>即使我們當前不收集任何資料，依據隱私慣例，我們依然提供透明溝通管道：</p>
+            <ul>
+                <li><strong>資料刪除請求</strong>：由於應用無雲端儲存及後端，所有資料（如有）僅存於您的本地裝置，您可直接卸載應用完成資料清除。</li>
+                <li><strong>存取與更正:</strong>遊戲記錄/信息只在本地儲存，目的是用作用戶練習或改善</li>
+            </ul>
+            <div class="highlight-box" style="background: #edf4fa;">
+                聯絡信箱：jasonlou2020@gmail.com ｜ 生效日期：2026年4月18日
+            </div>
+        </div>
+
+        <div class="footer-note">
+            [倉頡方塊] 承諾保持透明，若未來有任何涉及資料收集之變動，必重新取得授權。版本：v1.0 (2026.04)
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
+```
